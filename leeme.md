@@ -1,20 +1,36 @@
-## Ricardo Lopez NC 0085
-
-## imagen original
+## Ricardo Lopez 00845
+## imagen original 
 ![alt text](image.png)
-## imagen azul
+## traslacion
 ![alt text](image-1.png)
-## imagen verde
+## rotacion
 ![alt text](image-2.png)
-## imagen rojo
+## rotacion 
 ![alt text](image-3.png)
-## escala de grises
+## rotacion
 ![alt text](image-4.png)
-## rostros y ojos detectados
+## horizontal
 ![alt text](image-5.png)
-## cara recortada
+## vertical
 ![alt text](image-6.png)
-## imagen redimensionada
+## cizallamiento
 ![alt text](image-7.png)
-## imagen normalizada
+## cizallamiento
 ![alt text](image-8.png)
+## acercar
+![alt text](image-9.png)
+## chiquita
+![alt text](image-10.png)
+## suma
+![alt text](image-11.png)
+## resta
+![alt text](image-12.png)
+## multiplicacion
+![alt text](image-13.png)
+## division
+![alt text](image-14.png)
+## enmascaramiento
+![alt text](image-15.png)
+## fusion
+![alt text](image-16.png)
+![alt text](image-17.png)
